@@ -1,0 +1,27 @@
+"""
+Write a program to sort the given string.
+
+Input Format
+
+Input consists of 1 string.
+
+Constraints
+
+No Constraints
+
+Output Format
+
+Output print the ascending order of given string.
+
+Sample Input 0
+
+god
+Sample Output 0
+
+The sorted string is dgo
+"""
+
+
+s = input().strip()
+sorted_str = "".join(sorted(s))
+print(f"The sorted string is {sorted_str}")
